@@ -1,3 +1,13 @@
+## 2.1.0 (2026-11-30)
+
+### Features 🚀
+
+- **styles:** add --pine-border-radius-xs (4px) ([21e9ecb](https://github.com/Kajabi/ds-tokens/commit/21e9ecb))
+
+### ❤️ Thank You
+
+- Quinton Jason
+
 ## 2.0.1 (2026-11-13)
 
 ### Bug Fixes 🐛
