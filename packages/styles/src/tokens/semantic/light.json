@@ -26,6 +26,11 @@
     }
   },
   "border-radius": {
+    "xs": {
+      "value": "{dimension.050}",
+      "type": "borderRadius",
+      "description": "Badges, chips and other small, tight UI elements"
+    },
     "sm": {
       "value": "{dimension.050}",
       "type": "borderRadius",
