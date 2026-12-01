@@ -1,3 +1,13 @@
+## 2.2.0 (2026-12-01)
+
+### Features 🚀
+
+- **styles:** change --pine-border-radius-sm to 8px to match pds-box ([a0cfdbb](https://github.com/Kajabi/ds-tokens/commit/a0cfdbb))
+
+### ❤️ Thank You
+
+- Quinton Jason
+
 ## 2.1.0 (2026-11-30)
 
 ### Features 🚀
