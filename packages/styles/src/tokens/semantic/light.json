@@ -32,9 +32,9 @@
       "description": "Badges, chips and other small, tight UI elements"
     },
     "sm": {
-      "value": "{dimension.050}",
+      "value": "{dimension.100}",
       "type": "borderRadius",
-      "description": "Small inputs, tight UI elements"
+      "description": "Inputs, toggle rows and other compact containers"
     },
     "md": {
       "value": "{dimension.125}",
